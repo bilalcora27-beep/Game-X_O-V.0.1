@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="game X O , العبة اكس او ،tic tac toc , JavaScript games,free online game, لعبة ذكاء , HTML5, بدون تحميل , العب مع صديقك, two player game">
+    <title>game_X_O_v</title>
+    <!--  file css  -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    
+    <div class="submits">
+        
+        <div class="login">
+            <h2><span>L</span>OGIN</h2>
+            <div class="inputs">
+                <label for="name">name</label>
+                <input type="text" id="name">
+                <label for="password">password</label>
+                <div>
+                    <input type="password"id="password">
+                    
+                </div>
+            </div>
+            <button id="submit">submit</button>
+        </div>
+    </div>
+    
+    
+    
+    
+    <!-- Menu -->
+    <div id="menu" class="menu">
+        <nav>
+            <img src="profile.jpg" />
+            <button onclick="homeclick()" id="btnNav">☰</button>
+        </nav>
+        
+        <div class="content">
+            <!--  play is bot  -->
+            <div class="playJoueur">
+                <h3>Jouer contre un joueur</h3>
+                <p>★★★</p>
+                <button id="btnplayjoueur">play</button>
+            </div>
+        </div>
+        
+    </div>
+    
+    
+    <!-- play -->
+    <div class="play">
+        <nav>
+            <img src="profile.jpg" />
+            <button onclick="homeclick()" id="btnNav">☰</button>
+        </nav>
+        <h2 id="title">X</h2>
+        <div class="game">
+            
+            
+            <div class="divitem">
+                <div onclick="game(this.id)" class="item" id="item1"></div>
+                <div onclick="game(this.id)" class="item" id="item2"></div>
+                <div onclick="game(this.id)" class="item" id="item3"></div>
+            </div>
+            
+            <div  class="divitem">
+                <div onclick="game(this.id)" class="item" id="item4"></div>
+                <div onclick="game(this.id)" class="item" id="item5"></div>
+                <div onclick="game(this.id)" class="item" id="item6"></div>
+            </div>
+            
+            <div class="divitem">
+                <div onclick="game(this.id)" class="item" id="item7"></div>
+                <div onclick="game(this.id)" class="item" id="item8"></div>
+                <div onclick="game(this.id)" class="item" id="item9"></div>
+            </div>
+            
+        </div>
+        <button class="btnreload" onclick="location.reload()">reload</button>
+    </div>
+    
+    <!-- home click btn nav -->
+    
+    <div  class="home">
+        <a onclick="Back()">Back</a>
+        <a href="https://www.facebook.com/profile.php?id=61575673815781" target="_blank">facebook</a>
+        <a href="https://www.instagram.com/bilal__azraf__?igsh=MWllaWxvem1qbGt6bQ==" target="_blank">Instagram</a>
+        <a href="https://youtube.com/@azrafbilal?si=dEkOT-v0UhrOUt1W" target="_blank">YouTube</a>
+        <button onclick="localStorage.clear(); location.reload()">log out</button>
+    </div>
+    
+    
+    <!--  file JavaScript  -->
+    <script src="main.js"></script>
+</body>
+
+</html>

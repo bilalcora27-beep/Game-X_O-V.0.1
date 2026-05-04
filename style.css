@@ -1,0 +1,230 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: system-ui;
+}
+button{
+    cursor: pointer;
+    transition:  all 0.4s ease-in;
+}
+button:hover{
+    letter-spacing: 3px;
+}
+body{
+    width: 80%;
+    margin: auto;
+    overflow-x: hidden;
+}
+.submits{
+    width: 100%;
+    margin: 30px 0;
+}
+.submits .login{
+    width: 80%;
+    margin: auto;
+    background:#0000001A;
+    padding: 10px 0;
+    text-align: center;
+}
+.submits .login h2 span{
+    color: #E68B01;
+}
+.submits .login .inputs{
+    width: 80%;
+    margin: 12px auto;
+    display: flex;
+    flex-direction: column;
+    
+}
+.submits .login .inputs input{
+    height: 25px;
+    border: none;
+    outline: none;
+    padding: 4px;
+}
+.submits .login .inputs div{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    background: #fff;
+}
+label{
+    margin: 8px 0;
+}
+.submits .login .inputs div #password{
+    width: 90%;
+}
+.submits .login button{
+    width: 80%;
+    height: 35px;
+    border-radius: 5px;
+    border: none;
+    background: #01E61F;
+    font-size: 17px;
+    margin: 10px 0 ;
+}
+.menu{
+    width: 100%;
+    display: none;
+    
+}
+nav{
+    margin: 30px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+}
+nav img{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: 1px solid #5C5A5A;
+}
+nav button{
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: none;
+    font-size: 20px;
+}
+.menu .content{
+    
+    display: flex;
+    margin: 10px 0 ;
+    justify-content: center;
+    align-items: center;
+}
+.menu .content .playJoueur{
+    width: 40%;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    background: #AC00EB;
+}
+
+.menu .content .playJoueur h3{
+    color: #fff;
+    margin: 5px 0;
+}
+.menu .content .playJoueur p{
+    margin: 4px 0;
+    color: #EBE900;
+}
+.menu .content .playJoueur button{
+    width: 60% ;
+    height: 25px;
+    border: none;
+    font-size: 17px;
+    border-radius: 25px;
+    
+    background: #099B00;
+}
+
+.play{
+    margin: 10px 0;
+    display: none;
+}
+.play h2{
+    text-align: center;
+    background: green;
+    padding: 10px;
+    color: #fff;
+    margin: 30px;
+}
+.divitem{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.item{
+    width: 60%;
+    height: 160px;
+    background: green;
+    float: left;
+    margin: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 70px;
+}
+.item:hover{
+    background: #AC00EB;
+}
+.btnreload{
+    width: 80%;
+    height: 35px;
+    display: block;
+    margin: 10px auto;
+    border: none;
+    background: #000000;
+    color: #fff;
+    border-radius: 25px;
+}
+.home{
+    width: 140px;
+    background: #CCCCCC;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    border-radius: 5px;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+    right: 10%;
+    top: 80px;
+    z-index: 1;
+    display: none;
+}
+.home a, .home button{
+    width: 100%;
+    text-decoration: none;
+    color: #000000;
+    padding: 10px 0;
+    text-align: center;
+    border-radius: 5px;
+    display: block;
+}
+a:hover{
+    background: rgba(115, 115, 115, 1);
+}
+.home button{
+    border: none;
+    background: transparent;
+    color: #ff0000;
+    text-transform: capitalize;
+}
+@media (max-width: 600px) {
+    body{
+        width: 100%;
+    }
+    .submits{
+        margin: 30px 10px;
+    }
+    .submits .login {
+        width: 95%;
+        margin: 0;
+    }
+    img{
+        margin: 5px;
+    }
+    .menu .content{
+        flex-direction: column;
+    }
+    .menu .content div{
+        width: 90%;
+        margin: 10px;
+        height: 200px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .menu .content .playJoueur{
+        width: 90%;
+    }
+    .menu .content .playJoueur button{
+        margin: auto;
+        height: 35px;
+        width: 90%;
+    }
+}
